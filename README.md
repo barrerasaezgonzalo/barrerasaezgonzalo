@@ -1,13 +1,17 @@
-# Gonzalo Barrera
+# Gonzalo Barrera #
 
-Senior Software Engineer especializado en frontend y desarrollo de productos web.
+Senior Software Engineer focused on frontend engineering and product development.
 
-Trabajo principalmente con React, Next.js, TypeScript y arquitecturas modernas, con experiencia en testing, performance, integración de APIs y desarrollo de productos completos.
+I build modern web applications with React, Next.js and TypeScript, combining frontend architecture, API integration, testing and performance optimization to deliver complete, scalable products.
 
-## Stack
+## Tech Stack
 
-React · Next.js · TypeScript · JavaScript · Tailwind CSS · Node.js · Supabase · Vercel · Vitest · React Testing Library
+**Frontend:**  React · Next.js · TypeScript · JavaScript · Tailwind CSS
+**Backend:** Node.js · Python · FastAPI · Supabase · SQL
+**AI Engineering:** OpenAI API · Ollama · Groq · Coda 
+**Testing:** Vitest ·  React Testing Library · Pytest
+**Tools & Infrastructure:** Git · GitHub · Vercel · Docker
 
-## Actualmente
+## Currently
 
-Construyendo proyectos personales enfocados en IA, productividad y herramientas para desarrolladores.
+Building independent projects exploring AI integration, productivity systems and developer tools, with a focus on practical solutions and product experiences.
