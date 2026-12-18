@@ -8,8 +8,8 @@ I build modern web applications with React, Next.js and TypeScript, combining fr
 
 **Frontend:**  React · Next.js · TypeScript · JavaScript · Tailwind CSS
 **Backend:** Node.js · Python · FastAPI · Supabase · SQL
-**AI Engineering:** OpenAI API · Ollama · Groq · Coda 
-**Testing:** Vitest ·  React Testing Library 
+**AI Engineering:** OpenAI API · Ollama · Groq · Coda
+**Testing:** Vitest ·  React Testing Library
 **Tools & Infrastructure:** Git · GitHub · Vercel · Docker
 
 ## Currently
